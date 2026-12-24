@@ -13,6 +13,7 @@ npx -y public-records-mcp
 ```
 
 Hosted (Streamable HTTP): `https://public-records-mcp.playfirsties.workers.dev/mcp`
+
 Listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hunnerchristian4-rgb) as `io.github.hunnerchristian4-rgb/public-records-mcp` and on [Glama](https://glama.ai/mcp/servers/hunnerchristian4-rgb/public-records-mcp).
 
 ## The ecosystem
@@ -29,7 +30,7 @@ Listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v
 | [genealogy-records](https://github.com/hunnerchristian4-rgb/genealogy-records) | LOC newspapers + DPLA + Europeana, unified genealogy search | `npm i genealogy-records` |
 | [category-check](https://github.com/hunnerchristian4-rgb/category-check) | Answer normalization, typo tolerance, and split-scoring library (powers [firsties.app](https://firsties.app)) | `npm i category-check` |
 | [mcp-http-wrappers](https://github.com/hunnerchristian4-rgb/mcp-http-wrappers) | Hosted Streamable HTTP MCP wrappers (Cloudflare Workers) | — |
-
+Live demo: [Try public-records-mcp on Hugging Face Spaces](https://huggingface.co/spaces/findsapientia/public-records-mcp) — no install, no API key for the demo tools.
 Also live: **[PittRank](https://pittrank.me)** — Spring 2027 Pitt classes ranked by weighted professor score. **[Firsties](https://firsties.app)** — daily word game: one letter, every category, say what nobody else says.
 
 ## Skills on Agensi (free)
